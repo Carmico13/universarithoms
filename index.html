@@ -241,15 +241,19 @@
         <div class="nivells-grid">
             <div id="opcio-n1" class="boto-nivell seleccionat" onclick="seleccionarNivell(1)">
                 <strong>Nivell 1</strong>
+                <span>Sumes fàcils</span>
             </div>
             <div id="opcio-n2" class="boto-nivell" onclick="seleccionarNivell(2)">
                 <strong>Nivell 2</strong>
+                <span>Sumes i restes</span>
             </div>
             <div id="opcio-n3" class="boto-nivell" onclick="seleccionarNivell(3)">
                 <strong>Nivell 3</strong>
+                <span>Multiplicacions</span>
             </div>
             <div id="opcio-n4" class="boto-nivell" onclick="seleccionarNivell(4)">
                 <strong>Nivell 4</strong>
+                <span>Combinades</span>
             </div>
         </div>
 
@@ -271,7 +275,7 @@
 
     <!-- Modal Gran de Pregunta -->
     <div id="modal-pregunta">
-        <h2 id="titol-modal">🔎 Investigació Matemàtica (Nivell 1)</h2>
+        <h2 id="titol-modal">🔎 Investigació Matemàtica </h2>
         <div id="text-enunciat">Quant és 5 + 5?</div>
         <input type="number" id="input-resposta" placeholder="?" onkeydown="comprovarTeclaEnter(event)">
         <br>
@@ -444,32 +448,32 @@
 
             if (nivellActual === 1) {
                 num1 = Math.floor(Math.random() * 10) + 1;
-                num2 = Math.floor(Math.random() * 10) + 1;
-                respostaCorrectaActual = num1 + num2;
-                enunciat = `Quant és ${num1} + ${num2}?`;
+                num2 = Math.floor(Math.random() * 10) - 1;
+                respostaCorrectaActual = num1 - num2;
+                enunciat = `Quant és ${num1} - ${num2}?`;
             } else if (nivellActual === 2) {
                 if (Math.random() < 0.5) {
                     num1 = Math.floor(Math.random() * 20) + 5;
                     num2 = Math.floor(Math.random() * 20) + 5;
-                    respostaCorrectaActual = num1 + num2;
-                    enunciat = `Quant és ${num1} + ${num2}?`;
+                    respostaCorrectaActual = num1 - num2;
+                    enunciat = `Quant és ${num1} - ${num2}?`;
                 } else {
-                    num1 = Math.floor(Math.random() * 150) + 10;
-                    num2 = Math.floor(Math.random() * 100) + 1;
-                    respostaCorrectaActual = num1 + num2;
-                    enunciat = `Quant és ${num1} + ${num2}?`;
+                    num1 = Math.floor(Math.random() * 15) + 10;
+                    num2 = Math.floor(Math.random() * 10) + 1;
+                    respostaCorrectaActual = num1 - num2;
+                    enunciat = `Quant és ${num1} - ${num2}?`;
                 }
             } else if (nivellActual === 3) {
                 if (Math.random() < 0.6) {
-                    num1 = Math.floor(Math.random() * 99) + 2;
-                    num2 = Math.floor(Math.random() * 78) + 2;
-                    respostaCorrectaActual = num1 + num2;
-                    enunciat = `Quant és ${num1} + ${num2}?`;
+                    num1 = Math.floor(Math.random() * 9) + 2;
+                    num2 = Math.floor(Math.random() * 9) + 2;
+                    respostaCorrectaActual = num1 - num2;
+                    enunciat = `Quant és ${num1} - ${num2}?`;
                 } else {
-                    num1 = Math.floor(Math.random() * 999) + 20;
-                    num2 = Math.floor(Math.random() * 990) + 1;
-                    respostaCorrectaActual = num1 + num2;
-                    enunciat = `Quant és ${num1} + ${num2}?`;
+                    num1 = Math.floor(Math.random() * 30) + 20;
+                    num2 = Math.floor(Math.random() * 19) + 1;
+                    respostaCorrectaActual = num1 - num2;
+                    enunciat = `Quant és ${num1} - ${num2}?`;
                 }
             } else {
                 let tipus = Math.floor(Math.random() * 3);
@@ -477,18 +481,18 @@
                     num1 = Math.floor(Math.random() * 10) + 3;
                     num2 = Math.floor(Math.random() * 8) + 2;
                     let num3 = Math.floor(Math.random() * 15) + 1;
-                    respostaCorrectaActual = (num1 + num2) + num3;
-                    enunciat = `Quant és (${num1} + ${num2}) + ${num3}?`;
+                    respostaCorrectaActual = (num1 - num2)   num3;
+                    enunciat = `Quant és (${num1} - ${num2}) - ${num3}?`;
                 } else if (tipus === 1) {
                     num1 = Math.floor(Math.random() * 50) + 25;
                     num2 = Math.floor(Math.random() * 50) + 25;
-                    respostaCorrectaActual = num1 + num2;
-                    enunciat = `Quant és ${num1} + ${num2}?`;
+                    respostaCorrectaActual = num1 - num2;
+                    enunciat = `Quant és ${num1} - ${num2}?`;
                 } else {
                     num1 = Math.floor(Math.random() * 12) + 5;
                     num2 = Math.floor(Math.random() * 12) + 4;
-                    respostaCorrectaActual = num1 + num2;
-                    enunciat = `Quant és ${num1} + ${num2}?`;
+                    respostaCorrectaActual = num1 - num2;
+                    enunciat = `Quant és ${num1} - ${num2}?`;
                 }
             }
 
