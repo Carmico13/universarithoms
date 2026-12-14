@@ -6,7 +6,7 @@
 }
 
 body {
-    background-color: #f0f2f5;
+    background-color: #d8c4b6;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -14,7 +14,8 @@ body {
 }
 
 .contenidor-joc {
-    background-color: white;
+    background-color: #f4eee0;
+    border: 2px solid #b59f8c;
     width: 90%;
     max-width: 600px;
     padding: 30px;
@@ -96,14 +97,14 @@ h1 {
     font-size: 1.1rem;
     font-weight: bold;
     color: white;
-    background-color: #007bff;
+    background-color: #b59f8c;
     border: none;
     border-radius: 8px;
     cursor: pointer;
 }
 
 #btn-seguent:hover {
-    background-color: #0056b3;
+    background-color: #A38F7E;
 }
 
 .ocult {
@@ -144,8 +145,8 @@ h1 {
     align-items: center;
     gap: 4px;
     padding: 18px;
-    background-color: #f8f9fa;
-    border: 2px solid #dee2e6;
+    background-color: #ffffff;
+    border: 2px solid #b59f8c;
     border-radius: 10px;
     cursor: pointer;
     transition: all 0.2s ease;
@@ -153,7 +154,7 @@ h1 {
 
 .btn-nivell strong {
     font-size: 1.25rem;
-    color: #007bff;
+    color: #645040;
 }
 
 .btn-nivell span {
@@ -206,7 +207,7 @@ h1 {
 
 .camp-nom input:focus {
     outline: none;
-    border-color: #007bff;
+    border-color: #645040;
 }
 
 .podi-contenidor {
@@ -243,7 +244,7 @@ h1 {
 }
 
 .podi-item.pos-1 {
-    border-color: #ffd700;
+    border-color: #f7db22;
     background-color: #fffdf0;
 }
 

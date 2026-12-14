@@ -5,6 +5,31 @@
   box-sizing: border-box;
 }
 
+.escena-inici svg a {
+  cursor: pointer;
+}
+
+.escena-inici svg a:hover path,
+.escena-inici svg a:hover rect,
+.escena-inici svg a:hover circle {
+  fill: rgba(255, 255, 255, 0.2);
+  transition: fill 0.2s ease;
+}
+
+.escena-inici {
+  display: block;
+  width: 100%;
+  max-width: 100%;  
+  height: auto;
+}
+
+.escena-inici svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
 html, body {
   max-width: 100%;
   overflow-x: hidden;

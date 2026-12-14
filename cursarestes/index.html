@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cursa Matemàtica Contrarrellotge</title>
-    <link rel="icon" type="image/png" href="cursasumes.png" />
+    <link rel="icon" type="image/png" href="cursarestes.png" />
     <style>
         body {
             font-family: 'Helvetica', sans-serif;
@@ -153,7 +153,7 @@
             background: #ffffff;
             padding: 35px;
             border-radius: 16px;
-            border: 5px solid #f39c12;
+            border: 5px solid #f7db22;
             box-shadow: 0 15px 35px rgba(0,0,0,0.4);
             width: 90%;
             max-width: 620px;
@@ -223,7 +223,7 @@
     <!-- Menú d'inici -->
     <div id="pantalla-inicio" class="panell">
         <h1>Cursa Matemàtica</h1>
-        <p style="font-size: 14px; margin: 5px 0;">Agafa la bola daurada i resol les operacions. Cada 3 encerts puges de nivell!</p>
+        <p style="font-size: 14px; margin: 5px 0;">Agafa la bola daurada i resol les operacions. Cada 10 encerts puges de nivell!</p>
 
         <h3>1. Tria el teu personatge:</h3>
         <div class="personatges-grid">
@@ -241,19 +241,15 @@
         <div class="nivells-grid">
             <div id="opcio-n1" class="boto-nivell seleccionat" onclick="seleccionarNivell(1)">
                 <strong>Nivell 1</strong>
-                <span>Sumes fàcils</span>
             </div>
             <div id="opcio-n2" class="boto-nivell" onclick="seleccionarNivell(2)">
                 <strong>Nivell 2</strong>
-                <span>Sumes i restes</span>
             </div>
             <div id="opcio-n3" class="boto-nivell" onclick="seleccionarNivell(3)">
                 <strong>Nivell 3</strong>
-                <span>Multiplicacions</span>
             </div>
             <div id="opcio-n4" class="boto-nivell" onclick="seleccionarNivell(4)">
                 <strong>Nivell 4</strong>
-                <span>Combinades</span>
             </div>
         </div>
 
@@ -283,7 +279,7 @@
         <div id="feedback-resposta" style="font-weight: bold; font-size: 20px; margin-top: 15px;"></div>
     </div>
 
-    <canvas id="lienzoJuego" width="800" height="600"></canvas>
+    <canvas id="lienzoJuego" width="800" height="500"></canvas>
 
     <script>
         const canvas = document.getElementById("lienzoJuego");
@@ -425,7 +421,7 @@
         }
 
         function comprovarPujadaDeNivell() {
-            let nouNivell = nivellInicialSeleccionat + Math.floor(puntos / 3);
+            let nouNivell = nivellInicialSeleccionat + Math.floor(puntos / 10);
             if (nouNivell > nivellActual) {
                 nivellActual = nouNivell;
                 txtNivell.innerText = nivellActual;
@@ -447,8 +443,8 @@
             let num1, num2, enunciat;
 
             if (nivellActual === 1) {
-                num1 = Math.floor(Math.random() * 10) + 1;
-                num2 = Math.floor(Math.random() * 10) - 1;
+                num1 = Math.floor(Math.random() * 10) + 5;
+                num2 = Math.floor(Math.random() * 10) + 0;
                 respostaCorrectaActual = num1 - num2;
                 enunciat = `Quant és ${num1} - ${num2}?`;
             } else if (nivellActual === 2) {
@@ -481,7 +477,7 @@
                     num1 = Math.floor(Math.random() * 10) + 3;
                     num2 = Math.floor(Math.random() * 8) + 2;
                     let num3 = Math.floor(Math.random() * 15) + 1;
-                    respostaCorrectaActual = (num1 - num2)   num3;
+                    respostaCorrectaActual = (num1 - num2) - num3;
                     enunciat = `Quant és (${num1} - ${num2}) - ${num3}?`;
                 } else if (tipus === 1) {
                     num1 = Math.floor(Math.random() * 50) + 25;
